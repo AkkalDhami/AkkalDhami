@@ -83,6 +83,21 @@ Technical articles and notes on backend engineering and software development.
 </p>
 <br>
 
+## Learning Operating Systems
+
+I'm currently learning Operating Systems, one topic per day, and writing my notes up as I go.
+
+### [Module 01](https://www.akkal.me/docs/os/module-01)
+
+- [**01. Introduction to Operating System**](https://www.akkal.me/docs/os/module-01/01-intro): What an OS does, its goals, and the role it plays between hardware and applications. *(Dec 15, 2026)*
+- [**02. Computer Architecture Basics**](https://www.akkal.me/docs/os/module-01/02-computer-architecture-basics): CPU, registers, cache, memory hierarchy, stack vs heap, and how an instruction executes. *(Dec 16, 2026)*
+
+<br>
+<p align="center">
+  <img src="./assets/stars.svg" alt="Stars" width="60" />
+</p>
+<br>
+
 <p align="center">
   <a href="https://www.akkal.me/">Portfolio</a> / 
   <a href="https://github.com/akkaldhami">GitHub</a> /
