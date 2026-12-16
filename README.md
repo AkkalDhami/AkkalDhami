@@ -63,8 +63,8 @@ A production-ready, open-source starter for building documentation sites and sha
 
 Technical articles and notes on backend engineering and software development.
 
-- [**Backend Fundamentals-01**](https://www.akkal.me/docs/writing/backend-fundamentals-01): Backend Fundamentals Interview Questions
-- [**Backend Fundamentals-02**](https://www.akkal.me/docs/writing/backend-fundamentals-02): Backend Fundamentals Interview Questions
+- [**Backend Fundamentals-01**](https://www.akkal.me/docs/writing/backend-fundamentals-01): Backend Fundamentals Interview Questions - 01
+- [**Backend Fundamentals-02**](https://www.akkal.me/docs/writing/backend-fundamentals-02): Backend Fundamentals Interview Questions - 02
 - [**GitHub OAuth**](https://www.akkal.me/docs/writing/github-oauth): How I implement GitHub OAuth in a Node.js + TypeScript backend using Passport.
 - [**Google OAuth**](https://www.akkal.me/docs/writing/google-oauth): How I implement Google OAuth in a Node.js + TypeScript backend using Passport.
 - [**HTTP Methods & Status Codes**](https://www.akkal.me/docs/writing/http-status-codes): HTTP methods define what action the client wants to perform on a resource, while HTTP status codes indicate the result of that action.
@@ -72,7 +72,7 @@ Technical articles and notes on backend engineering and software development.
 - [**MongoDB Aggregation**](https://www.akkal.me/docs/writing/mongodb-aggregation): MongoDB aggregation is a feature that allows you to perform complex data transformations and analysis on your MongoDB collections.
 - [**Setting Up ESLint, Commitlint, Lint-Staged, Husky, and Prettier in a Node.js Application**](https://www.akkal.me/docs/writing/nodejs-tooling-setup): Learn to set up essential development tools in a Node.js application, including ESLint, Commitlint, Lint-Staged, Husky, and Prettier.
 - [**Normalization**](https://www.akkal.me/docs/writing/normalization): Learn database normalization concepts including functional dependencies, keys, 1NF, 2NF, 3NF, BCNF, 4NF, 5NF, denormalization, and common use cases
-- [**Introduction to Redis**](https://www.akkal.me/docs/writing/redis): Learn about Redis
+- [**Introduction to Redis**](https://www.akkal.me/docs/writing/redis): Learn the basics of Redis, an in-memory key-value database, and how to use it effectively in your applications.
 - [**Replication and Sharding**](https://www.akkal.me/docs/writing/replication-and-sharding): Replication and Sharding are two fundamental techniques used to scale databases, but they solve different problems.
 - [**REST API Basics**](https://www.akkal.me/docs/writing/rest-api-basics): A complete guide to REST API principles and theory with Node.js and Express examples.
 - [**YAML Basics**](https://www.akkal.me/docs/writing/yaml): Learn the basics of YAML syntax, including key-value pairs, arrays, objects, and more.
