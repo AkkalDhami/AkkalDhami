@@ -17,6 +17,72 @@ I'd love to connect, whether it's about work, collaboration, or just a chat. You
 </p>
 <br>
 
+## Projects
+
+A selection of projects I've built and contributed to.
+
+### nepui
+
+nepui is an open-source, CSS-first component library with 70+ components written in plain CSS.
+
+`Next.js` `React` `TypeScript` `JavaScript` `Motion` `CSS` `HTML` `Base UI` `Fumadocs` `Node.js` `Vercel` `Npm`
+
+[Live site](https://nepui.vercel.app) · [Repository](https://github.com/akkaldhami/nepui)
+
+### OpenNotes
+
+OpenNotes is a free, open-source platform for discovering, reading, downloading, and sharing educational notes.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Motion` `shadcn/ui` `PostgreSQL` `Neon` `Drizzle ORM` `NextAuth` `Redis` `Zod` `Vercel`
+
+[Live site](https://opennotesbyme.vercel.app) · [Repository](https://github.com/akkaldhami/opennotes)
+
+### servercn
+
+servercn is an open-source component registry for building production-ready Node.js backends, inspired by the shadcn/ui philosophy.
+
+`Node.js` `TypeScript` `Express.js` `Next.js` `Motion` `Tailwind CSS` `MongoDB` `PostgreSQL` `MySQL` `Prisma` `Drizzle ORM` `Redis` `Zod` `Vercel` `Npm`
+
+[Live site](https://www.servercn.xyz) · [Repository](https://github.com/akkaldhami/servercn)
+
+### shadcn/ui starter
+
+A production-ready, open-source starter for building documentation sites and shadcn-compatible component registries with shadcn/ui and fumadocs.
+
+`Next.js` `React` `TypeScript` `Motion` `Tailwind CSS` `shadcn/ui` `Fumadocs` `Vercel`
+
+[Live site](https://shadcnui-starter.vercel.app) · [Repository](https://github.com/akkaldhami/shadcn-ui-starter)
+
+<br>
+<p align="center">
+  <img src="./assets/stars.svg" alt="Stars" width="60" />
+</p>
+<br>
+
+## Writing
+
+Technical articles and notes on backend engineering and software development.
+
+- [**Backend Fundamentals-01**](https://www.akkal.me/docs/writing/backend-fundamentals-01): Backend Fundamentals Interview Questions
+- [**Backend Fundamentals-02**](https://www.akkal.me/docs/writing/backend-fundamentals-02): Backend Fundamentals Interview Questions
+- [**GitHub OAuth**](https://www.akkal.me/docs/writing/github-oauth): How I implement GitHub OAuth in a Node.js + TypeScript backend using Passport.
+- [**Google OAuth**](https://www.akkal.me/docs/writing/google-oauth): How I implement Google OAuth in a Node.js + TypeScript backend using Passport.
+- [**HTTP Methods & Status Codes**](https://www.akkal.me/docs/writing/http-status-codes): HTTP methods define what action the client wants to perform on a resource, while HTTP status codes indicate the result of that action.
+- [**Kafka**](https://www.akkal.me/docs/writing/kafka): Understand Kafka fundamentals and how it enables scalable, fault-tolerant asynchronous communication between services.
+- [**MongoDB Aggregation**](https://www.akkal.me/docs/writing/mongodb-aggregation): MongoDB aggregation is a feature that allows you to perform complex data transformations and analysis on your MongoDB collections.
+- [**Setting Up ESLint, Commitlint, Lint-Staged, Husky, and Prettier in a Node.js Application**](https://www.akkal.me/docs/writing/nodejs-tooling-setup): Learn to set up essential development tools in a Node.js application, including ESLint, Commitlint, Lint-Staged, Husky, and Prettier.
+- [**Normalization**](https://www.akkal.me/docs/writing/normalization): Learn database normalization concepts including functional dependencies, keys, 1NF, 2NF, 3NF, BCNF, 4NF, 5NF, denormalization, and common use cases
+- [**Introduction to Redis**](https://www.akkal.me/docs/writing/redis): Learn about Redis
+- [**Replication and Sharding**](https://www.akkal.me/docs/writing/replication-and-sharding): Replication and Sharding are two fundamental techniques used to scale databases, but they solve different problems.
+- [**REST API Basics**](https://www.akkal.me/docs/writing/rest-api-basics): A complete guide to REST API principles and theory with Node.js and Express examples.
+- [**YAML Basics**](https://www.akkal.me/docs/writing/yaml): Learn the basics of YAML syntax, including key-value pairs, arrays, objects, and more.
+
+<br>
+<p align="center">
+  <img src="./assets/stars.svg" alt="Stars" width="60" />
+</p>
+<br>
+
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
