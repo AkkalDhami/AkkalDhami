@@ -83,6 +83,18 @@ Technical articles and notes on backend engineering and software development.
 </p>
 <br>
 
+<p align="center">
+  <a href="https://www.akkal.me/">Portfolio</a> / 
+  <a href="https://github.com/akkaldhami">GitHub</a> /
+  <a href="https://x.com/akkal_dhami_">X (Twitter)</a> /
+  <a href="https://discord.com/users/1364265336714563625">Discord</a> /
+  <a href="https://www.linkedin.com/in/akkal-dhami-854273378">LinkedIn</a> /
+  <a href="https://app.daily.dev/akkal">daily.dev</a> /
+  <a href="mailto:dhamiakkal21@gmail.com">Email</a> /
+  <a href="https://akkal.com.np/">Website</a> 
+</p>
+
+
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
