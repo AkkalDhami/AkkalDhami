@@ -18,38 +18,10 @@ I'd love to connect, whether it's about work, collaboration, or just a chat. You
 ## Projects
 
 A selection of projects I've built and contributed to.
-
-### nepui
-
-nepui is an open-source, CSS-first component library with 70+ components written in plain CSS.
-
-`Next.js` `React` `TypeScript` `JavaScript` `Motion` `CSS` `HTML` `Base UI` `Fumadocs` `Node.js` `Vercel` `Npm`
-
-[Live site](https://nepui.vercel.app) · [Repository](https://github.com/akkaldhami/nepui)
-
-### OpenNotes
-
-OpenNotes is a free, open-source platform for discovering, reading, downloading, and sharing educational notes.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Motion` `shadcn/ui` `PostgreSQL` `Neon` `Drizzle ORM` `NextAuth` `Redis` `Zod` `Vercel`
-
-[Live site](https://opennotesbyme.vercel.app) · [Repository](https://github.com/akkaldhami/opennotes)
-
-### servercn
-
-servercn is an open-source component registry for building production-ready Node.js backends, inspired by the shadcn/ui philosophy.
-
-`Node.js` `TypeScript` `Express.js` `Next.js` `Motion` `Tailwind CSS` `MongoDB` `PostgreSQL` `MySQL` `Prisma` `Drizzle ORM` `Redis` `Zod` `Vercel` `Npm`
-
-[Live site](https://www.servercn.xyz) · [Repository](https://github.com/akkaldhami/servercn)
-
-### shadcn/ui starter
-
-A production-ready, open-source starter for building documentation sites and shadcn-compatible component registries with shadcn/ui and fumadocs.
-
-`Next.js` `React` `TypeScript` `Motion` `Tailwind CSS` `shadcn/ui` `Fumadocs` `Vercel`
-
-[Live site](https://shadcnui-starter.vercel.app) · [Repository](https://github.com/akkaldhami/shadcn-ui-starter)
+- [nepui](https://nepui.vercel.app): nepui is an open-source, CSS-first component library with 70+ components written in plain CSS. [Live site](https://nepui.vercel.app) · [Repository](https://github.com/akkaldhami/nepui)
+- [OpenNotes](https://opennotesbyme.vercel.app): OpenNotes is a free, open-source platform for discovering, reading, downloading, and sharing educational notes. [Live site](https://opennotesbyme.vercel.app) · [Repository](https://github.com/akkaldhami/opennotes)
+- [servercn](https://www.servercn.xyz): servercn is an open-source component registry for building production-ready Node.js backends, inspired by the shadcn/ui philosophy. [Live site](https://www.servercn.xyz) · [Repository](https://github.com/akkaldhami/servercn)
+- [shadcn/ui starter](https://shadcnui-starter.vercel.app): A production-ready, open-source starter for building documentation sites and shadcn-compatible component registries with shadcn/ui and fumadocs. [Live site](https://shadcnui-starter.vercel.app) · [Repository](https://github.com/akkaldhami/shadcn-ui-starter)
 
 <br>
 <p align="center">
