@@ -1,8 +1,6 @@
 # Hi, I'm Akkal Dhami
 
-Full-stack Developer and second-year BSc.CSIT student based in Kathmandu, Nepal.
-
-I enjoy building software that solves real-world problems, exploring how systems work under the hood, and continuously improving my understanding of software engineering. I work mostly with **Next.js**, **React**, **Node.js**, **TypeScript**, **PostgreSQL** and **Tailwind CSS**.
+Full-stack Developer and second-year BSc.CSIT student based in Kathmandu, Nepal. I enjoy building software that solves real-world problems, exploring how systems work under the hood, and continuously improving my understanding of software engineering. I work mostly with **Next.js**, **React**, **Node.js**, **TypeScript**, **PostgreSQL** and **Tailwind CSS**.
 
 Some of my favorite projects are [**servercn**](https://servercn.vercel.app), an open-source component registry for Node.js backends, like the shadcn ecosystem but for the server side.<br />
 [**OpenNotes**](https://opennotesbyme.vercel.app) is a free, open-source platform where students and educators can discover, upload, download, and share educational notes, with no sign-up needed for browsing.<br />
