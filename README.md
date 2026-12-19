@@ -63,6 +63,7 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 - [**02. Computer Architecture Basics**](https://www.akkal.me/docs/os/module-01/02-computer-architecture-basics): CPU, registers, cache, memory hierarchy, stack vs heap, and how an instruction executes. *(Dec 16, 2026)*
 - [**03. Kernel, User Space and System Calls**](https://www.akkal.me/docs/os/module-01/03-kernel-and-system-calls): User mode vs kernel mode, system calls, interrupts, and traps. *(Dec 17, 2026)*
 - [**04. OS Structures**](https://www.akkal.me/docs/os/module-01/04-os-structures): Monolithic, layered, microkernel, and hybrid kernels, plus the boot process. *(Dec 18, 2026)*
+- [**05. OS Fundamentals Interview Questions**](https://www.akkal.me/docs/os/module-01/05-os-fundamentals-interview-question): Commonly asked OS basics questions with simple, clear answers. *(Dec 19, 2026)*
 
 <br>
 <p align="center">
