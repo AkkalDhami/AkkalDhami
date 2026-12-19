@@ -57,13 +57,19 @@ Technical articles and notes on backend engineering and software development.
 
 I'm currently learning Operating Systems, one topic per day, and writing my notes up as I go.
 
-### [Module 01](https://www.akkal.me/docs/os/module-01)
-
+<!-- ### [Module 01](https://www.akkal.me/docs/os/module-01) -->
+<details>
+  <summary>
+    <h3>Module 01 - Operating System Basics</h3>
+  </summary>
+  
 - [**01. Introduction to Operating System**](https://www.akkal.me/docs/os/module-01/01-intro): What an OS does, its goals, and the role it plays between hardware and applications. *(Dec 15, 2026)*
 - [**02. Computer Architecture Basics**](https://www.akkal.me/docs/os/module-01/02-computer-architecture-basics): CPU, registers, cache, memory hierarchy, stack vs heap, and how an instruction executes. *(Dec 16, 2026)*
 - [**03. Kernel, User Space and System Calls**](https://www.akkal.me/docs/os/module-01/03-kernel-and-system-calls): User mode vs kernel mode, system calls, interrupts, and traps. *(Dec 17, 2026)*
 - [**04. OS Structures**](https://www.akkal.me/docs/os/module-01/04-os-structures): Monolithic, layered, microkernel, and hybrid kernels, plus the boot process. *(Dec 18, 2026)*
 - [**05. OS Fundamentals Interview Questions**](https://www.akkal.me/docs/os/module-01/05-os-fundamentals-interview-questions): Commonly asked OS basics questions with simple, clear answers. *(Dec 19, 2026)*
+
+</details>
 
 <br>
 <p align="center">
