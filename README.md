@@ -71,6 +71,15 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 
 </details>
 
+<details>
+  <summary>
+    <h3>Module 02 - Processes and Threads</h3>
+  </summary>
+  
+- [**01. Processes**](https://www.akkal.me/docs/os/module-02/processes): Process vs program, memory layout, process states, and the PCB. *(Dec 20, 2026)*
+
+</details>
+
 <br>
 <p align="center">
   <img src="./assets/stars.svg" alt="Stars" width="60" />
