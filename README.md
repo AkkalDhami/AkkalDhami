@@ -77,6 +77,7 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
   </summary>
   
 - [**2.1 Processes**](https://www.akkal.me/docs/os/module-02/01-processes): Process vs program, memory layout, process states, and the PCB. *(Dec 20, 2026)*
+- [**2.2 Process Creation (fork, exec, wait)**](https://www.akkal.me/docs/os/module-02/02-process-creation): How processes are created and terminated, plus zombie and orphan processes. *(Dec 21, 2026)*
 
 </details>
 
