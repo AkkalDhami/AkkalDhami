@@ -79,6 +79,7 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 - [**2.1 Processes**](https://www.akkal.me/docs/os/module-02/01-processes): Process vs program, memory layout, process states, and the PCB. *(Dec 20, 2026)*
 - [**2.2 Process Creation (fork, exec, wait)**](https://www.akkal.me/docs/os/module-02/02-process-creation): How processes are created and terminated, plus zombie and orphan processes. *(Dec 21, 2026)*
 - [**2.3 Context Switching**](https://www.akkal.me/docs/os/module-02/03-context-switching): What gets saved and restored, and why a context switch is expensive.  *(Dec 22, 2026)*
+- [**2.4 Threads**](https://www.akkal.me/docs/os/module-02/04-threads): User vs kernel threads, multithreading models, thread vs process, and thread pools. *(Dec 23, 2026)*
 
 </details>
 
