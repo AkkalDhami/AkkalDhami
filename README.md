@@ -81,6 +81,7 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 - [**2.3 Context Switching**](https://www.akkal.me/docs/os/module-02/03-context-switching): What gets saved and restored, and why a context switch is expensive.  *(Dec 22, 2026)*
 - [**2.4 Threads**](https://www.akkal.me/docs/os/module-02/04-threads): User vs kernel threads, multithreading models, thread vs process, and thread pools. *(Dec 23, 2026)*
 - [**2.5 Inter-Process Communication**](https://www.akkal.me/docs/os/module-02/05-ipc): Pipes, message queues, shared memory, sockets, and signals. *Dec 24, 2026)*
+- [**2.6 Process and Thread Interview Questions**](https://www.akkal.me/docs/os/module-02/06-process-thread-interview-questions) Process vs thread, context switching, IPC, and zombie process questions answered. *Dec 25, 2026)*
 
 </details>
 
