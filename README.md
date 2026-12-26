@@ -85,6 +85,15 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 
 </details>
 
+<details>
+  <summary>
+    <h3>Module 03 - CPU Scheduling</h3>
+  </summary>
+  
+- [**3.1 Scheduling Basics**](https://www.akkal.me/docs/os/module-03/01-scheduling-basics): Preemptive vs non-preemptive, scheduler types, and metrics like turnaround and waiting time. *(Dec 26, 2026)*
+
+</details>
+
 <br>
 <p align="center">
   <img src="./assets/stars.svg" alt="Stars" width="60" />
