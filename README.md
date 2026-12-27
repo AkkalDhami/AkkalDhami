@@ -91,6 +91,7 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
   </summary>
   
 - [**3.1 Scheduling Basics**](https://www.akkal.me/docs/os/module-03/01-scheduling-basics): Preemptive vs non-preemptive, scheduler types, and metrics like turnaround and waiting time. *(Dec 26, 2026)*
+- [**3.2 FCFS, SJF and Priority Scheduling**](https://www.akkal.me/docs/os/module-03/02-basic-scheduling-algorithms): Classic algorithms with worked examples, convoy effect, and starvation. *(Dec 27, 2026)*
 
 </details>
 
