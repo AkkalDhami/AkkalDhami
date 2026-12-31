@@ -95,6 +95,7 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 - [**3.3 Round Robin and MLFQ**](https://www.akkal.me/docs/os/module-03/03-round-robin-and-mlfq): Time quantum trade-offs and how multi-level feedback queues adapt to workloads. *(Dec 28, 2026)*
 - [**3.4 Linux Scheduler (CFS)**](https://www.akkal.me/docs/os/module-03/04-linux-cfs): How the Completely Fair Scheduler works and how priorities and nice values affect it. *(Dec 29, 2026)*
 - [**3.5 Practice - Scheduling Algorithms**](https://www.akkal.me/docs/os/module-03/05-scheduling-practice): Numerical problems: Gantt charts, average waiting time, and turnaround time. *(Dec 30, 2026)*
+- [**3.6 Scheduling Interview Questions**](https://www.akkal.me/docs/os/module-03/06-scheduling-interview-questions): Common scheduling theory questions and trade-offs explained simply. *(Dec 31, 2026)*
 
 </details>
 
