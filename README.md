@@ -99,6 +99,15 @@ I'm currently learning Operating Systems, one topic per day, and writing my note
 
 </details>
 
+<details>
+  <summary>
+    <h3>Module 04 - Concurrency and Synchronization</h3>
+  </summary>
+  
+- [**4.1 Race Conditions and Critical Sections**](https://www.akkal.me/docs/os/module-04/01-race-conditions): Why shared data breaks, the critical section problem, and its three requirements. *(Jan 01, 2027)*
+
+</details>
+
 <br>
 <p align="center">
   <img src="./assets/stars.svg" alt="Stars" width="60" />
